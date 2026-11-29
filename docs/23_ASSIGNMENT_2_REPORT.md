@@ -143,6 +143,6 @@ With zero active games, Game was stopped and started through Azure. A different 
 
 In clean-clone Compose testing on November 19, stopping Game left Rooms health and lobby reads at HTTP 200. Start returned HTTP 503 with `game_start_pending` (234 ms), and retry after recovery returned the same Game ID. With Rooms stopped, Game state and host audio remained available under an existing ticket. New tickets became available again after recovery. These peer-outage checks ran locally. [Outage evidence](20_SERVICE_SPLIT.md#clean-clone-acceptance--2026-11-19)
 
-### AI disclosure draft
+### AI disclosure
 
-For author review. Generative AI assisted with planning, code and tests, infrastructure and CI/CD, troubleshooting, and drafting this report. The project AI usage log records the accepted contributions and explanations. The author will review the disclosure and the log before submitting.
+I used Codex to assist me with Assignment 2, as documented in `AI_USAGE.md`, and to polish the layout and formatting of this report. For example, I asked it to check the deployment pipeline and verify that migration `002` preserved a saved match. I used those checks to document the deployment and migration results.
